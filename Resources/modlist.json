@@ -21,7 +21,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/Arisuzea/PunkCity/refs/heads/main/Resources/static-images/PunkCity.webp",
       "readme": "https://punkcity.vercel.app/#preinstall",
-      "download": "https://authored-files.wabbajack.org/PunkCity RELOADED.wabbajack_5cfcbf7a-4d77-45db-bfbb-41b699016a4a",
+      "download": "https://authored-files.wabbajack.org/PunkCity RELOADED.wabbajack_5c22f504-5c12-4fad-af77-4d88740cdf65",
       "machineURL": "PunkCity",
       "discordURL": "https://discord.gg/qQebydDHFz",
       "websiteURL": "https://punkcity.vercel.app/",
@@ -33,17 +33,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "wWxKj77Gpv8=",
-      "Size": 374043085,
-      "NumberOfArchives": 1392,
-      "SizeOfArchives": 49214308304,
-      "NumberOfInstalledFiles": 16423,
-      "SizeOfInstalledFiles": 51388289940,
-      "TotalSize": 100602598244
+      "Hash": "eeuFRsLxa4I=",
+      "Size": 378050610,
+      "NumberOfArchives": 1389,
+      "SizeOfArchives": 49214222706,
+      "NumberOfInstalledFiles": 16453,
+      "SizeOfInstalledFiles": 51407270978,
+      "TotalSize": 100621493684
     },
     "version": "3.2.1",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-17T09:39:05.5375943Z",
+    "dateUpdated": "2026-12-17T11:52:57.1157094Z",
     "repositoryName": ""
   }
 ]
