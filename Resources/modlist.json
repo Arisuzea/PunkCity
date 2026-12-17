@@ -20,7 +20,7 @@
     "force_down": false,
     "links": {
       "image": "https://raw.githubusercontent.com/Arisuzea/PunkCity/refs/heads/main/Resources/static-images/PunkCity.webp",
-      "readme": "https://arisuzea.github.io/PunkCity",
+      "readme": "https://punkcity.vercel.app/#preinstall",
       "download": "https://authored-files.wabbajack.org/PunkCity RELOADED.wabbajack_93eef4cf-441e-45a0-a038-2d3373bc41f9",
       "machineURL": "PunkCity",
       "discordURL": "https://discord.gg/qQebydDHFz",
